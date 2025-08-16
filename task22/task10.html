@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+    .box {
+      padding: 10px;
+      margin: 10px;
+      border: 2px solid black;
+      background-color: rgb(19, 168, 69);
+    }
+  </style>
+</head>
+<body>
+  <div id="myDiv" class="box">This is the original div</div>
+  <button onclick="cloneDiv()">Clone Div</button>
+
+  <script>
+    function cloneDiv() {
+      let original = document.getElementById("myDiv");   
+      let clone = original.cloneNode(true);              
+      original.after(clone);                            
+    }
+  </script>
+</body>
+</html>

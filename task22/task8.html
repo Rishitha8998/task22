@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="myPara">This is a paragraph.</p>
+  <button onclick="addSpan()">Append Span</button>
+
+  <script>
+    function addSpan() {
+      let para = document.getElementById("myPara");    
+      let span = document.createElement("span");       
+      span.textContent = " [Extra text]";             
+      span.style.color = "blue";                      
+      para.append(span);                               
+    }
+  </script>
+</body>
+</html>

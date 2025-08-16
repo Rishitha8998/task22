@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+    .active {
+      color: rgb(23, 146, 170);
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <p id="myPara" class="active">This is a paragraph.</p>
+  <button onclick="checkActive()">Check if Active</button>
+
+  <script>
+    function checkActive() {
+      let para = document.getElementById("myPara");  
+      console.log(para.classList.contains("active"));  
+    }
+  </script>
+</body>
+</html>
